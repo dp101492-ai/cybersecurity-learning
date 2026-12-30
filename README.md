@@ -1,2 +1,2 @@
 # cybersecurity-learning
-My Linux, Bash and Cybersecurity learning portfolio
+My Linux, Python, HTML, CSS, Bash and Cybersecurity learning portfolio
